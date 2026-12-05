@@ -2,6 +2,8 @@
 
 给 Windows 上的 Google Antigravity 加一枚跟着窗口走的额度圆环。它贴在窗口右上角、和原有的工具栏按钮并排，点一下就能看到各模型组的 **每周** 与 **5 小时** 剩余额度，以及 **还有多久重置**。
 
+> **English summary.** A floating quota ring for Google Antigravity on Windows. The ring always shows the tightest remaining limit; click it and a panel opens with each model group's weekly and 5-hour percentages plus the official reset countdown. Numbers come from the CLI's read-only `agy --print "/usage" --output-format json` call. If you have used *ccusage* for Claude Code, this is the same idea, live in the corner of the window.
+
 <p align="center">
   <img src="docs/overlay.png" width="780" alt="额度圆环出现在 Antigravity 窗口右上角">
 </p>
